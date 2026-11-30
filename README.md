@@ -10,6 +10,9 @@ This repository holds the canonical metadata for [Headlamp](https://headlamp.dev
 | `project.yaml` | Canonical project metadata (name, maturity, repositories, governance links, …) |
 | `maintainers.yaml` | Maintainer and reviewer roster used for drift detection and mailing-list sync |
 | `CODEOWNERS` | Ensures PRs to this repo require maintainer approval |
+| `CONTRIBUTING.md` | How to propose changes to this repository |
+| `LICENSE` | The Apache-2.0 license, as for the other Headlamp repositories |
+| `.github/security-insights.yml` | [Security Insights](https://github.com/ossf/security-insights) data for OpenSSF Baseline |
 | `.github/workflows/validate.yaml` | CI — validates `project.yaml` and `maintainers.yaml` on every PR |
 | `.github/workflows/update-landscape.yml` | Automatically proposes landscape updates when `project.yaml` changes |
 
